@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.blend1
+dataset/adl_dataset.zip
+opengl_screenshot.bmp
+.DS_Store
+Thumbs.db
